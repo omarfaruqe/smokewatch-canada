@@ -5,7 +5,10 @@
 A national data engineering platform that tracks wildfires, smoke and air quality across all
 Canadian provinces and territories, and estimates daily population exposure to poor air.
 
-**[Version française](README.fr.md)** · **[dbt docs and lineage](https://omarfaruqe.github.io/smokewatch-canada/)**
+**[Live demo](https://103.99.176.180/smokewatch/)** · **[Version française](README.fr.md)** · **[dbt docs and lineage](https://omarfaruqe.github.io/smokewatch-canada/)**
+
+> The live demo runs on a personal server addressed by IP, with a self-signed certificate, so
+> your browser may ask you to confirm before opening it. Try replaying to 30 June 2023.
 
 ## Data sources
 
